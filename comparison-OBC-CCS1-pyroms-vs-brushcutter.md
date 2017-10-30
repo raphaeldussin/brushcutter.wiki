@@ -1,6 +1,8 @@
 We compare results from the interpolation of SODA 3.3.1 (date = 01/08/1980) onto the CCS1 domain using
 the older pyroms scripts and brushcutter.
 
+![](https://github.com/raphaeldussin/brushcutter/blob/master/examples/dev/compare_obc_pyroms%2Bbrushcutter.png)
+
     import numpy as np
     import netCDF4 as nc
     import matplotlib.pylab as plt
